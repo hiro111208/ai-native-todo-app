@@ -1,0 +1,8 @@
+# Changes to the guardrails need the owner's review.
+# Only enforced if branch protection requires code-owner review.
+/.github/            @hiro111208
+/.claude/            @hiro111208
+/scripts/check.sh    @hiro111208
+/tests/acceptance/   @hiro111208
+/REVIEW.md           @hiro111208
+/CLAUDE.md           @hiro111208
